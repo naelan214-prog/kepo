@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>JANGAN DI KLIK</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f0f8ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+      font-family: Arial, sans-serif;
+    }
+
+    img {
+      max-width: 30%;
+      height: auto;
+      border-radius: 20px;
+      box-shadow: 0 0 20px #aaa;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      color: #31307b;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>LOH DIBILANGIN JANGAN DI KLIK !!!</h1>
+
+  <!-- Ganti URL gambar sesuai keinginan -->
+  <img src="p.jpg" alt="Anomali">
+
+</body>
+</html>
